@@ -46,11 +46,11 @@ Add JitPack and the dependency (brings `poi-ooxml` transitively):
 <dependency>
     <groupId>com.github.pparedesam</groupId>
     <artifactId>excel-report-kit</artifactId>
-    <version>v1.0.0</version>
+    <version>v1.0.1</version>
 </dependency>
 ```
 
-Gradle: `implementation 'com.github.pparedesam:excel-report-kit:v1.0.0'`
+Gradle: `implementation 'com.github.pparedesam:excel-report-kit:v1.0.1'`
 
 ```java
 @ExcelSheet(name = "Payments")
